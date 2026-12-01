@@ -32,7 +32,7 @@ const typoraTocCompat = {
 export default withMermaid(
   defineConfig({
     base: '/my_note/',
-    srcExclude: ['docs/**', 'README.md'],
+    srcExclude: ['docs/**', 'README.md', 'Theory/Mechanics.md'],
 
     lang: 'zh-CN',
 
@@ -193,10 +193,6 @@ export default withMermaid(
                   link: '/Theory/Computer_Organization'
                 },
                 {
-                  text: 'CO · 期中复习与速查卡',
-                  link: '/Theory/Computer_Organization_Midterm'
-                },
-                {
                   text: 'Digital Logic Design (DLD)',
                   link: '/Theory/Digital_Logic_Design'
                 }
@@ -225,10 +221,6 @@ export default withMermaid(
                 {
                   text: 'General Physics II (电磁与光学)',
                   link: '/Theory/General_Physics_II'
-                },
-                {
-                  text: 'Mechanics (力学导论与期末复习)',
-                  link: '/Theory/Mechanics'
                 }
               ]
             },

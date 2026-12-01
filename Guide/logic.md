@@ -16,7 +16,7 @@ description: 笔记目录和几门课程之间的联系。
 | 数据结构 | [FDS](/Theory/Fundamentals_of_Data_Structure)、[ADS](/Theory/Advanced_Data_Structure_Algorithm_Analysis) |
 | 硬件与系统 | [数字逻辑](/Theory/Digital_Logic_Design)、[计算机组成](/Theory/Computer_Organization)、[Verilog](/Theory/Verilog_HDL) |
 | 数学 | [离散数学](/Theory/Discrete_Mathematics)、[概率统计](/Theory/Probability_and_Mathematical_Statistics) |
-| 物理 | [普通物理](/Theory/General_Physics)、[力学导论](/Theory/Mechanics) |
+| 物理 | [普通物理](/Theory/General_Physics) |
 | 实验报告 | [实验与作业](/Lab/) |
 
 ## 几门课怎么接起来

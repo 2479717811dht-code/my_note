@@ -82,30 +82,7 @@ description: 浙江大学计算机科学与技术专业核心理论课与数学�
     <div class="bento-card-footer">
       <div class="bento-chips">
         <span class="bento-chip">流水线微架构</span>
-        <span class="bento-chip">Cache映射</span>
-      </div>
-      <span class="bento-arrow">→</span>
-    </div>
-  </a>
-
-  <a href="./Computer_Organization_Midterm.html" class="bento-card">
-    <div>
-      <div class="bento-card-top">
-        <span class="bento-code-badge">CO-MID</span>
-        <span class="bento-tag-badge core">备考宝典</span>
-      </div>
-      <div class="bento-card-body">
-        <div class="bento-icon-box">🎯</div>
-        <div class="bento-content">
-          <span class="bento-title">计组期中手册与速查卡</span>
-          <span class="bento-desc">单周期数据通路推导、流水线冲突处理详解、ALU/浮点运算与考场速查卡</span>
-        </div>
-      </div>
-    </div>
-    <div class="bento-card-footer">
-      <div class="bento-chips">
-        <span class="bento-chip">265KB完备主手册</span>
-        <span class="bento-chip">考场速查卡</span>
+        <span class="bento-chip">期中复习</span>
       </div>
       <span class="bento-arrow">→</span>
     </div>
@@ -280,28 +257,6 @@ description: 浙江大学计算机科学与技术专业核心理论课与数学�
     </div>
   </a>
 
-  <a href="./Mechanics.html" class="bento-card">
-    <div>
-      <div class="bento-card-top">
-        <span class="bento-code-badge">MECH</span>
-        <span class="bento-tag-badge math">工程力学</span>
-      </div>
-      <div class="bento-card-body">
-        <div class="bento-icon-box">⚙️</div>
-        <div class="bento-content">
-          <span class="bento-title">力学导论 · 期末复习</span>
-          <span class="bento-desc">动量与能量定理、刚体动力学、流体力学初步、模拟考题精选与考前速记导图</span>
-        </div>
-      </div>
-    </div>
-    <div class="bento-card-footer">
-      <div class="bento-chips">
-        <span class="bento-chip">期末总复习</span>
-        <span class="bento-chip">考前速记</span>
-      </div>
-      <span class="bento-arrow">→</span>
-    </div>
-  </a>
 </div>
 
 ---

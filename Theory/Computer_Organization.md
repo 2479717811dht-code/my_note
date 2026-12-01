@@ -19,6 +19,21 @@
 
 ---
 
+## 期中复习资料 {#midterm-review}
+
+配合课程笔记按章节查阅，也可以打开[完整期中手册与考场速查卡](./Computer_Organization_Midterm.md)。
+
+| 复习内容 | 资料入口 |
+| --- | --- |
+| 使用说明与查阅方法 | [手册导读](./Computer_Organization_Midterm.md#g01) |
+| Chapter 1：计算机基础与性能 | [CPU 时间、CPI 与性能分析](./Computer_Organization_Midterm.md#c1-01) |
+| Chapter 2：指令与汇编 | [RISC-V 指令、编码与程序翻译](./Computer_Organization_Midterm.md#c2-01) |
+| Chapter 3：计算机算术 | [整数、浮点数与算术运算](./Computer_Organization_Midterm.md#c3-01) |
+| Chapter 4：处理器 | [数据通路、控制与流水线](./Computer_Organization_Midterm.md#c4-01) |
+| 题型练习 | [例题与解答](./Computer_Organization_Midterm.md#q01) |
+
+---
+
 ## Chapter 2: Instructions: Language of the Machine
 
 > 指令: 机器的语言

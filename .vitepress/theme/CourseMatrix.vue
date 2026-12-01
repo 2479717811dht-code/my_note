@@ -39,7 +39,7 @@ const courses = [
     icon: '🖥️',
     title: '计算机组成',
     desc: 'RISC-V / MIPS · 指令集 · 单周期/流水线数据通路 · Cache 存储层次',
-    chips: ['流水线微架构', 'Cache 映射'],
+    chips: ['流水线微架构', '期中复习'],
     link: '/Theory/Computer_Organization'
   },
   {
@@ -121,17 +121,6 @@ const courses = [
   },
   {
     category: 'core',
-    code: 'CO-MID',
-    tag: '备考速查',
-    tagType: 'core',
-    icon: '🎯',
-    title: '计组期中手册与速查卡',
-    desc: 'RISC-V/MIPS 指令 · 单周期/流水线数据通路推导 · 冒险冲突与考场速查卡',
-    chips: ['期中复习', '考场速查'],
-    link: '/Theory/Computer_Organization_Midterm'
-  },
-  {
-    category: 'core',
     code: 'ALGO',
     tag: '算法实战',
     tagType: 'core',
@@ -162,17 +151,6 @@ const courses = [
     desc: '经典力热基础 · 电磁学高斯环路定理 · 麦克斯韦方程组 · 波动光学与量子物理',
     chips: ['I & II 全览', '电磁与光学'],
     link: '/Theory/General_Physics'
-  },
-  {
-    category: 'math',
-    code: 'MECH',
-    tag: '工程力学',
-    tagType: 'math',
-    icon: '⚙️',
-    title: '力学导论期末复习',
-    desc: '动量能量守恒 · 刚体转动动力学 · 考前速记导图与 25 道模拟题深度解析',
-    chips: ['期末总复习', '考前速记'],
-    link: '/Theory/Mechanics'
   },
   {
     category: 'math',

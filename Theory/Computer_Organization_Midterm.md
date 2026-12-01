@@ -5,6 +5,8 @@ description: 计算机组成核心考点、RISC-V/MIPS 指令集、单周期/流
 
 # 计算机组成期中开卷资料：完整主手册
 
+[返回计算机组成课程笔记](./Computer_Organization.md#midterm-review)
+
 导航：G 使用指南；C1/C2/C3/C4 四章；Q01-Q80 题型；M 模拟卷；E 英文与更正；V 术语。附录另见逐页解读。
 
 ## 快速目录
