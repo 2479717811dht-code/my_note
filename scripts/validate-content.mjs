@@ -38,7 +38,7 @@ for(const filename of ['CourseMatrix.vue','HomeIntro.vue','AsideOutlineTracker.v
   const source=fs.readFileSync(root+'/.vitepress/theme/'+filename,'utf8');const {descriptor,errors:e}=parse(source);errors.push(...e.map(error=>({file:filename,error})))
   try {const script=compileScript(descriptor,{id:filename});const t=compileTemplate({source:descriptor.template.content,filename,id:filename,compilerOptions:{bindingMetadata:script.bindings}});errors.push(...t.errors.map(error=>({file:filename,error})))}catch(e){errors.push({file:filename,error:e.message})}
 }
-for(const file of ['reading.css','home.css'])try{postcss.parse(fs.readFileSync(root+'/.vitepress/theme/'+file,'utf8'))}catch(e){errors.push({file,error:e.message})}
+for(const file of ['custom.css','garden-refinements.css'])try{postcss.parse(fs.readFileSync(root+'/.vitepress/theme/'+file,'utf8'))}catch(e){errors.push({file,error:e.message})}
 fs.mkdirSync(path.join(root, '.vitepress/cache'), { recursive: true })
 fs.writeFileSync(path.join(root, '.vitepress/cache/content-validation.json'),JSON.stringify({pages:pages.length,links,images,errors},null,2))
 console.log(JSON.stringify({pages:pages.length,links,images,errors:errors.slice(0,30),totalErrors:errors.length},null,2))

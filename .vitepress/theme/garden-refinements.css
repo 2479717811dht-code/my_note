@@ -1,0 +1,75 @@
+/* Keep the garden's established palette, type, artwork and article treatment. */
+:focus-visible { outline: 2px solid var(--wi-accent); outline-offset: 4px; }
+.VPHome .vp-doc.container { max-width: 1152px; }
+.VPHome .VPFeatures .VPFeature { padding: 0 !important; }
+.VPHome .VPFeatures .VPFeature .box { padding: 24px; }
+.VPHome .VPFeatures .VPFeature .icon { margin-bottom: 12px; background: var(--vp-c-brand-soft); }
+.VPHome .VPFeatures .VPFeature .title { margin-top: 0 !important; }
+.VPHome .VPFeatures .link-text-icon { display: none; }
+.VPHome .garden-badge-wrap { margin-top: 1rem; }
+.VPHome .garden-quote-box { margin-block: 1.6rem 2.4rem; }
+.VPHome .garden-banner-card { max-width: 760px; margin-top: 3.5rem; }
+.semester-shelf { margin: 2.6rem 0 3.2rem; }
+.shelf-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 22px; }
+.shelf-kicker { font-size: 14px; letter-spacing: .06em; color: var(--wi-accent); }
+.vp-doc .shelf-heading h2 { font-size: 24px; line-height: 1.5; margin: 6px 0 0; padding: 0; border: 0; }
+.vp-doc .shelf-heading h2::before { display: none; }
+.shelf-all { flex-shrink: 0; font-size: 14px; padding: 7px 13px; border: 1px solid var(--wi-border); border-radius: 999px; }
+.semester-books { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.semester-book { --book-accent: var(--wi-accent); display: flex; align-items: center; position: relative; min-width: 0; gap: 16px; padding: 20px 24px; border: 1px solid var(--wi-border); border-left: 5px solid var(--book-accent); border-radius: 5px 16px 16px 5px; background: var(--vp-c-bg-elv); box-shadow: var(--wi-shadow-xs); color: var(--wi-text) !important; text-decoration: none !important; transition: transform .2s, box-shadow .2s; }
+.semester-book.blue { --book-accent: #6483b1; }
+.semester-book.green { --book-accent: #6e9478; }
+.semester-book.gold { --book-accent: #c49754; }
+.semester-book:hover { transform: translateY(-3px); box-shadow: var(--wi-shadow-sm); }
+.semester-book::after { display: none !important; }
+.book-icon { flex: 0 0 auto; font-size: 28px; }
+.book-copy { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.book-copy strong { font-size: 18px; font-weight: 700; }
+.book-copy > span { font-size: 14px; line-height: 1.6; color: var(--wi-text-soft); }
+.book-code { margin-left: auto; font: 12px var(--vp-font-family-mono); color: var(--wi-muted); }
+.catalog-tools { display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; align-items: center; }
+.catalog-tools .matrix-filter-bar { margin-bottom: 0; }
+.course-search { display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: var(--vp-c-bg-elv); border: 1px solid var(--wi-border); border-radius: 12px; color: var(--wi-text-soft); }
+.search-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.course-search input { width: 210px; min-width: 0; font: inherit; font-size: 16px; background: transparent; color: var(--wi-text); }
+.course-search:focus-within { outline: 2px solid var(--wi-accent); outline-offset: 2px; }
+.course-search input:focus-visible { outline: none; }
+.result-count { font-size: 14px; color: var(--wi-text-soft); }
+.catalog-empty { text-align: center; padding: 36px 20px; border: 1px dashed var(--wi-border); border-radius: 16px; }
+.catalog-empty button { color: var(--wi-accent); text-decoration: underline; text-underline-offset: 4px; }
+.VPHome .matrix-container .matrix-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.VPHome .matrix-container .matrix-card { min-width: 0; }
+.VPHome .matrix-container .card-desc { font-size: 14px; color: var(--wi-text-soft); line-height: 1.7; -webkit-line-clamp: 3; }
+.VPHome .matrix-container .chip-item, .VPHome .matrix-container .tag-badge { font-size: 12px; }
+.VPHome .matrix-container .card-title { line-height: 1.5; }
+.VPHome .matrix-container .code-badge { font-size: 12px; }
+.theme-mode-row { width: 100%; }
+.vp-doc mjx-container[display='true'] { max-width: 100%; overflow-x: auto; overflow-y: hidden; padding-block: 6px; }
+.vp-doc table { max-width: 100%; overflow-x: auto; }
+.vp-doc { overflow-wrap: break-word; }
+.dark .semester-book { background: linear-gradient(145deg, #25201e, #1f1b19); }
+@media (max-width: 1000px) {
+  .VPHome .matrix-container .matrix-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .VPHome .vp-doc.container { padding-inline: 22px; }
+  .VPHome .VPFeatures .item { width: 50%; }
+  .VPHome .VPFeatures .VPFeature .box { padding: 16px; }
+  .VPHome .VPFeatures .VPFeature .title { font-size: 16px !important; }
+  .VPHome .VPFeatures .VPFeature .details { font-size: 14px !important; }
+  .shelf-heading { align-items: start; flex-direction: column; gap: 12px; }
+  .vp-doc .shelf-heading h2 { font-size: 22px; }
+  .semester-books { grid-template-columns: 1fr; }
+  .semester-book { padding: 18px; }
+  .catalog-tools { align-items: stretch; }
+  .course-search { width: 100%; }
+  .course-search input { width: 100%; }
+  .VPHome .matrix-container .matrix-grid { grid-template-columns: 1fr; }
+  .VPHome .matrix-container .matrix-filter-bar { width: 100%; gap: 4px; }
+  .VPHome .matrix-container .matrix-filter-btn { padding: 8px 10px; font-size: 14px; }
+  .vp-doc { font-size: 16px; }
+  .vp-doc h1, .vp-doc h1 * { font-size: 1.8rem !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

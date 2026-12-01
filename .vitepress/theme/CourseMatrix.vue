@@ -5,8 +5,8 @@ import { courseHref, filterCourses } from './course-catalog.mjs'
 const currentCategory = ref('all')
 const query = ref('')
 const categories = [
-  { key: 'all', name: '全部' }, { key: 'core', name: '计算机' },
-  { key: 'math', name: '数理与通识' }, { key: 'lab', name: '实验与作业' }
+  { key: 'all', name: '全部', icon: '📚' }, { key: 'core', name: '计算机', icon: '💻' },
+  { key: 'math', name: '数理与通识', icon: '📐' }, { key: 'lab', name: '实验与作业', icon: '🔬' }
 ]
 const courses = [
   {
@@ -249,25 +249,386 @@ function reset() { query.value = ''; currentCategory.value = 'all' }
 
 <template>
   <div class="matrix-container">
+    <!-- 分类切换导航条 -->
     <div class="catalog-tools">
-      <div class="matrix-filter-bar" role="group" aria-label="课程分类">
-        <button v-for="cat in categories" :key="cat.key" type="button"
-          :class="['matrix-filter-btn', { active: currentCategory === cat.key }]"
-          :aria-pressed="currentCategory === cat.key" @click="currentCategory = cat.key">{{ cat.name }}</button>
-      </div>
-      <label class="course-search"><span class="sr-only">搜索课程</span>
-        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg>
-        <input v-model="query" type="search" placeholder="课程名、缩写或关键词" autocomplete="off">
-      </label>
+    <div class="matrix-filter-bar" role="group" aria-label="课程分类">
+      <button
+        v-for="cat in categories"
+        :key="cat.key"
+        type="button"
+        :class="['matrix-filter-btn', { active: currentCategory === cat.key }]"
+        :aria-pressed="currentCategory === cat.key"
+        @click="currentCategory = cat.key"
+      >
+        <span class="btn-icon">{{ cat.icon }}</span>
+        <span>{{ cat.name }}</span>
+        <span v-if="cat.key === 'all'" class="count-pill">{{ courses.length }}</span>
+      </button>
+    </div>
+
+    <label class="course-search"><span class="search-label">搜索课程</span><input v-model="query" type="search" placeholder="课程名、缩写或关键词" autocomplete="off"></label>
     </div>
     <p class="result-count" role="status" aria-live="polite">{{ filteredCourses.length }} 门课程与专题</p>
+    <!-- 课程卡片网格 -->
     <div v-if="filteredCourses.length" class="matrix-grid">
-      <a v-for="item in filteredCourses" :key="item.code" :href="withBase(courseHref(item.link))" class="matrix-card">
-        <div class="card-top"><span class="code-badge">{{ item.code }}</span><span class="card-tag">{{ item.tag }}</span></div>
-        <h3 class="card-title">{{ item.title }}</h3><p class="card-desc">{{ item.desc }}</p>
-        <div class="card-footer"><span>{{ item.chips.join(' / ') }}</span><span aria-hidden="true">↗</span></div>
+      <a
+        v-for="item in filteredCourses"
+        :key="item.code"
+        :href="withBase(courseHref(item.link))"
+        class="matrix-card"
+      >
+        <div class="card-top">
+          <span class="code-badge">{{ item.code }}</span>
+          <span :class="['tag-badge', item.tagType]">{{ item.tag }}</span>
+        </div>
+
+        <div class="card-body">
+          <div class="icon-box">{{ item.icon }}</div>
+          <div class="info-box">
+            <span class="card-title">{{ item.title }}</span>
+            <span class="card-desc">{{ item.desc }}</span>
+          </div>
+        </div>
+
+        <div class="card-footer">
+          <div class="chips-group">
+            <span v-for="chip in item.chips" :key="chip" class="chip-item">
+              {{ chip }}
+            </span>
+          </div>
+        </div>
       </a>
     </div>
     <div v-else class="catalog-empty"><p>没有找到相关课程，换个词试试。</p><button type="button" @click="reset">清空筛选</button></div>
   </div>
 </template>
+
+<style scoped>
+.matrix-container {
+  margin: 1.6rem 0 2.8rem;
+  width: 100%;
+}
+
+/* 分类切换栏 */
+.matrix-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+  background: rgba(184, 91, 68, 0.06);
+  padding: 6px;
+  border-radius: 14px;
+  border: 1px solid rgba(184, 91, 68, 0.1);
+  width: fit-content;
+  max-width: 100%;
+}
+
+.matrix-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 10px;
+  border: none;
+  background: transparent;
+  color: var(--wi-text-soft, #63544e);
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  white-space: nowrap;
+}
+
+.matrix-filter-btn:hover {
+  color: var(--wi-accent, #b85b44);
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.matrix-filter-btn.active {
+  background: #ffffff;
+  color: var(--wi-accent, #b85b44);
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(184, 91, 68, 0.14), 0 1px 3px rgba(0, 0, 0, 0.03);
+}
+
+.btn-icon {
+  font-size: 0.95rem;
+}
+
+.count-pill {
+  font-size: 0.72rem;
+  background: rgba(184, 91, 68, 0.1);
+  color: var(--wi-accent-dark, #963d28);
+  padding: 1px 6px;
+  border-radius: 999px;
+  margin-left: 2px;
+}
+
+/* 卡片网格 */
+.matrix-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+  width: 100%;
+}
+
+.matrix-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 18px 20px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.94) 0%, rgba(253, 249, 243, 0.82) 100%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(184, 91, 68, 0.14);
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(184, 91, 68, 0.05);
+  text-decoration: none !important;
+  color: inherit !important;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  overflow: hidden;
+}
+
+.matrix-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, transparent 0%, var(--wi-accent, #b85b44) 50%, transparent 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.matrix-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(184, 91, 68, 0.42);
+  box-shadow: 0 14px 34px -4px rgba(184, 91, 68, 0.16), 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.matrix-card:hover::before {
+  opacity: 1;
+}
+
+/* 卡片顶部 */
+.card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.code-badge {
+  font-family: var(--vp-font-family-mono, monospace);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--wi-accent-dark, #963d28);
+  background: rgba(184, 91, 68, 0.09);
+  padding: 3px 8px;
+  border-radius: 6px;
+  letter-spacing: 0.5px;
+  border: 1px solid rgba(184, 91, 68, 0.15);
+}
+
+.tag-badge {
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 999px;
+  letter-spacing: 0.3px;
+}
+
+.tag-badge.core {
+  background: rgba(184, 91, 68, 0.1);
+  color: var(--wi-accent-dark, #963d28);
+}
+
+.tag-badge.math {
+  background: rgba(78, 122, 199, 0.1);
+  color: #2b5597;
+}
+
+.tag-badge.lab {
+  background: rgba(46, 139, 87, 0.1);
+  color: #246e44;
+}
+
+.tag-badge.life {
+  background: rgba(198, 138, 76, 0.12);
+  color: #945d1f;
+}
+
+/* 卡片内容 */
+.card-body {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(184, 91, 68, 0.1) 0%, rgba(250, 245, 238, 0.8) 100%);
+  border: 1px solid rgba(184, 91, 68, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.45rem;
+  flex-shrink: 0;
+  box-shadow: 0 2px 6px rgba(184, 91, 68, 0.04);
+}
+
+.info-box {
+  flex: 1;
+  min-width: 0;
+}
+
+.card-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--wi-heading, #2a1e1b);
+  line-height: 1.35;
+  margin-bottom: 4px;
+  display: block;
+  transition: color 0.2s ease;
+}
+
+.matrix-card:hover .card-title {
+  color: var(--wi-accent, #b85b44);
+}
+
+.card-desc {
+  font-size: 0.84rem;
+  color: var(--wi-muted, #95847d);
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* 卡片底部 */
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid rgba(184, 91, 68, 0.08);
+  padding-top: 10px;
+  margin-top: auto;
+}
+
+.chips-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.chip-item {
+  font-size: 0.72rem;
+  color: var(--wi-text-soft, #63544e);
+  background: #fbf7f2;
+  padding: 2px 6px;
+  border-radius: 4px;
+  border: 1px solid rgba(184, 91, 68, 0.08);
+}
+
+.card-arrow {
+  color: var(--wi-muted, #95847d);
+  font-size: 1.15rem;
+  font-weight: bold;
+  transition: transform 0.25s ease, color 0.25s ease;
+  line-height: 1;
+}
+
+.matrix-card:hover .card-arrow {
+  transform: translateX(4px);
+  color: var(--wi-accent, #b85b44);
+}
+
+@media (max-width: 640px) {
+  .matrix-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 深色模式适配 */
+.dark .matrix-filter-bar {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.dark .matrix-filter-btn {
+  color: #a89f9c;
+}
+
+.dark .matrix-filter-btn:hover {
+  color: #e58d76;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.dark .matrix-filter-btn.active {
+  background: rgba(217, 120, 96, 0.22);
+  color: #f2a694;
+  border: 1px solid rgba(217, 120, 96, 0.4);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+.dark .matrix-card {
+  background: linear-gradient(145deg, rgba(32, 27, 26, 0.94) 0%, rgba(25, 21, 20, 0.88) 100%);
+  border-color: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.32);
+}
+
+.dark .matrix-card:hover {
+  border-color: rgba(217, 120, 96, 0.45);
+  box-shadow: 0 14px 36px -4px rgba(0, 0, 0, 0.55), 0 0 16px rgba(217, 120, 96, 0.12);
+}
+
+.dark .code-badge {
+  color: #f0a895;
+  background: rgba(217, 120, 96, 0.16);
+  border-color: rgba(217, 120, 96, 0.28);
+}
+
+.dark .icon-box {
+  background: linear-gradient(135deg, rgba(217, 120, 96, 0.15) 0%, rgba(35, 30, 28, 0.8) 100%);
+  border-color: rgba(217, 120, 96, 0.2);
+}
+
+.dark .card-title {
+  color: #f0eae4;
+}
+
+.dark .card-desc {
+  color: #a49690;
+}
+
+.dark .chip-item {
+  color: #b0a39c;
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.dark .card-footer {
+  border-top-color: rgba(255, 255, 255, 0.06);
+}
+
+.dark .tag-badge.math {
+  background: rgba(96, 140, 205, 0.16);
+  color: #a4c2ea;
+}
+
+.dark .tag-badge.lab {
+  background: rgba(72, 158, 108, 0.16);
+  color: #92d3ab;
+}
+
+.dark .tag-badge.life {
+  background: rgba(212, 158, 90, 0.16);
+  color: #ecc991;
+}
+</style>

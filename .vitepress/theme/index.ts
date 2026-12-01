@@ -5,8 +5,8 @@ const BreakGames = defineAsyncComponent(() => import('./BreakGames.vue'))
 import CourseMatrix from './CourseMatrix.vue'
 import AsideOutlineTracker from './AsideOutlineTracker.vue'
 import CollegeLogoFilter from './CollegeLogoFilter.vue'
-import './reading.css'
-import './home.css'
+import './custom.css'
+import './garden-refinements.css'
 
 export default {
   extends: DefaultTheme,

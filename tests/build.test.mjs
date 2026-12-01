@@ -9,6 +9,8 @@ test('production build includes semester pages, assets and the course catalog', 
   await build(root)
   const home = await fs.readFile(new URL('../.vitepress/dist/index.html', import.meta.url), 'utf8')
   assert.match(home, /找一门课/)
+  assert.match(home, /\/my_note\/cute\.gif/)
+  assert.match(home, /\/my_note\/indexPerson\.png/)
   assert.match(home, /\/my_note\/Guide\/semester\.html/)
   assert.doesNotMatch(home, /\/Lab\/\.html/)
   const semester = await fs.readFile(new URL('../.vitepress/dist/Guide/semester.html', import.meta.url), 'utf8')

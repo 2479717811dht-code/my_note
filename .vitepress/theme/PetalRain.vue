@@ -5,16 +5,19 @@ let intervalId = null
 
 onMounted(() => {
   if (typeof window === 'undefined') return
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
 
   const symbols = ['✦', '✨', '♥', '❀', '✿']
   const colors = ['#b85b44', '#cf6e57', '#d9822b', '#e29578', '#c68a4c']
 
   function createPetal() {
+    if (document.hidden) return
     const existing = document.querySelectorAll('.garden-falling-petal')
-    if (existing.length > 18) return
+    if (existing.length >= 18) return
 
     const petal = document.createElement('div')
     petal.className = 'garden-falling-petal'
+    petal.setAttribute('aria-hidden', 'true')
     petal.innerText = symbols[Math.floor(Math.random() * symbols.length)]
 
     petal.style.position = 'fixed'
