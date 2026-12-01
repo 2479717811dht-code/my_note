@@ -5,15 +5,13 @@ description: 赛博木鱼,极客贪吃蛇,2048小游戏与极客冲浪社区
 
 # 休息一下 · Break
 
-<div class="garden-badge">☕ 劳逸结合 · 严禁过度内卷喵</div>
-
-辛苦了!学习与推导之余,不妨停下紧绷的思绪,敲敲木鱼积攒功德,玩几局怀旧游戏,或是到极客社区逛逛.
+不想看笔记的时候，玩一会儿。
 
 <BreakGames />
 
-## 极客冲浪 · 推荐站点
+## 随便逛逛
 
-优质学术,体育,科技与开发者交流社区直达:
+几个常用网站：
 
 <div class="garden-bookmarks-grid">
   <a href="https://www.cc98.org/" target="_blank" rel="noopener noreferrer" class="bookmark-card">
@@ -25,7 +23,7 @@ description: 赛博木鱼,极客贪吃蛇,2048小游戏与极客冲浪社区
         </div>
         <span class="bookmark-tag">浙大专属</span>
       </div>
-      <div class="bookmark-desc">ZJUer 的精神桃花源与校园树洞,课程测评与二手交流</div>
+      <div class="bookmark-desc">校内论坛，查课评、看帖子。</div>
     </div>
     <div class="bookmark-link-text">访问站点 ↗</div>
   </a>
@@ -67,7 +65,7 @@ description: 赛博木鱼,极客贪吃蛇,2048小游戏与极客冲浪社区
         </div>
         <span class="bookmark-tag">开源世界</span>
       </div>
-      <div class="bookmark-desc">全球最大的代码托管平台与开源开发者技术协作生态</div>
+      <div class="bookmark-desc">放代码，也找点有意思的项目。</div>
     </div>
     <div class="bookmark-link-text">访问站点 ↗</div>
   </a>

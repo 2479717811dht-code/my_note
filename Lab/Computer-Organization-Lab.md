@@ -5,9 +5,14 @@ description: 计算机系统硬件实验：单周期与流水线 CPU 微架构�
 
 # 计算机组成与系统实验 · Computer Organization Lab
 
-<div class="garden-badge">🖥️ 软硬贯通 · 从门级电路到 SoC 计算机系统</div>
+## 2026 秋冬实验记录
 
-浙江大学计算机科学与技术专业核心系统实验，旨在打通数字逻辑电路、微架构指令集与软硬件协同系统之间的设计鸿沟。
+- [Lab 2：CPU 调试环境](./Computer_Organization/Lab2/report)
+- [Lab 3：乘法、除法与浮点加法](./Computer_Organization/Lab3/report)
+- [Lab 4：单周期 CPU](./Computer_Organization/Lab4/report)
+
+
+计组实验报告，主要是 Verilog 仿真、CPU 数据通路和 SoC 集成。
 
 ---
 
@@ -63,7 +68,7 @@ description: 计算机系统硬件实验：单周期与流水线 CPU 微架构�
 
 ---
 
-## 实验体系全景图
+## 实验体系图
 
 ```mermaid
 flowchart LR

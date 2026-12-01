@@ -1,0 +1,279 @@
+{
+  "date": "2026-12-01",
+  "entries": [
+    {
+      "source": "概率论与数理统计/章节题库/01-概率论的基本概念.md",
+      "dest": "Theory/Probability_Practice/01-概率论的基本概念.md",
+      "group": "概率统计",
+      "title": "第1章 概率论的基本概念",
+      "date": "2026-11-23",
+      "sha256": "2f0486ef7c9841138e792066baee8270559d4efa6255b469dd78b524ecd7015e"
+    },
+    {
+      "source": "概率论与数理统计/章节题库/02-随机变量及其概率分布.md",
+      "dest": "Theory/Probability_Practice/02-随机变量及其概率分布.md",
+      "group": "概率统计",
+      "title": "第2章 随机变量及其概率分布",
+      "date": "2026-11-23",
+      "sha256": "7d7a072391486873112830b0df2f77f077140f66c3691dbf4dc74825851a17b7"
+    },
+    {
+      "source": "概率论与数理统计/章节题库/03-多元随机变量及其分布.md",
+      "dest": "Theory/Probability_Practice/03-多元随机变量及其分布.md",
+      "group": "概率统计",
+      "title": "第3章 多元随机变量及其分布",
+      "date": "2026-11-23",
+      "sha256": "df4935363d1420f85a71a6fba2fbef2ece4daa5604df94d228db677311ed0f7f"
+    },
+    {
+      "source": "概率论与数理统计/章节题库/04-随机变量的数字特征.md",
+      "dest": "Theory/Probability_Practice/04-随机变量的数字特征.md",
+      "group": "概率统计",
+      "title": "第4章 随机变量的数字特征",
+      "date": "2026-11-23",
+      "sha256": "ccbc58e4f5ad3049411c5cd63f8e6c22c93959347d8be491d7d162ff755f989d"
+    },
+    {
+      "source": "概率论与数理统计/章节题库/05-大数定律及中心极限定理.md",
+      "dest": "Theory/Probability_Practice/05-大数定律及中心极限定理.md",
+      "group": "概率统计",
+      "title": "第5章 大数定律及中心极限定理",
+      "date": "2026-11-23",
+      "sha256": "a48d6467834abe55fa8ab436a52d94224c066813dcbaa39f96f33112f430ae36"
+    },
+    {
+      "source": "概率论与数理统计/章节题库/06-统计量与抽样分布.md",
+      "dest": "Theory/Probability_Practice/06-统计量与抽样分布.md",
+      "group": "概率统计",
+      "title": "第6章 统计量与抽样分布",
+      "date": "2026-11-23",
+      "sha256": "989102c5de4430a35a8d7fcdcb3d33b96e763c81769d608a1298638c1eeb9087"
+    },
+    {
+      "source": "概率论与数理统计/章节题库/07-参数估计.md",
+      "dest": "Theory/Probability_Practice/07-参数估计.md",
+      "group": "概率统计",
+      "title": "第7章 参数估计",
+      "date": "2026-11-23",
+      "sha256": "b6bc1dc1cb01a4e2dbd73ca9b7d90f4f4894339efba418b61bc66e3ea4df722f"
+    },
+    {
+      "source": "概率论与数理统计/章节题库/08-假设检验.md",
+      "dest": "Theory/Probability_Practice/08-假设检验.md",
+      "group": "概率统计",
+      "title": "第8章 假设检验",
+      "date": "2026-11-23",
+      "sha256": "684aa90abb3c1213ccce5e49fdd0b7a700f747cd2b304d7d7233eb5954a5a77c"
+    },
+    {
+      "source": "概率论与数理统计/章节题库/09-方差分析与回归分析.md",
+      "dest": "Theory/Probability_Practice/09-方差分析与回归分析.md",
+      "group": "概率统计",
+      "title": "第9章 方差分析与回归分析",
+      "date": "2026-11-23",
+      "sha256": "66543fad9dc9e0de78029af207284fcf7c6de7c9bd8015f5df6c3286bc64b832"
+    },
+    {
+      "source": "概率论与数理统计/章节题库/知识点索引.md",
+      "dest": "Theory/Probability_Practice/知识点索引.md",
+      "group": "概率统计",
+      "title": "知识点索引",
+      "date": "2026-11-23",
+      "sha256": "c62e336c904ebfcce9d316f38877bd9a0646557733032051795c9eba40a730e5"
+    },
+    {
+      "source": "概率论与数理统计/第五章预习讲义.md",
+      "dest": "Theory/Probability_Practice/preview-ch5.md",
+      "group": "概率统计",
+      "title": "第五章预习｜大数定律及中心极限定理",
+      "date": "2026-11-27",
+      "sha256": "59e042ba1daff3e2a566b53328da3be61916f9bfa0931eadca0259cdb3993194"
+    },
+    {
+      "source": "概率论与数理统计/笔记/Probability_and_Mathematical_Statistics_Review.md",
+      "dest": "Theory/Probability_Practice/review.md",
+      "group": "概率统计",
+      "title": "概率论与数理统计（精简复习版）",
+      "date": "2026-11-05",
+      "sha256": "aaf7038971030065e11b7d86ef318189bbb1442ef411626ddcb1b97cfcc899ed"
+    },
+    {
+      "source": "Computer Organization/final/src/05_Chapter4Part2_流水线数据通路.md",
+      "dest": "Theory/Computer_Organization_Final/05_Chapter4Part2_流水线数据通路.md",
+      "group": "计算机组成",
+      "title": "Chapter 4 Part 2 | 流水线：数据通路、控制与冒险",
+      "date": "2026-11-10",
+      "sha256": "1a282be5f924d33fcb785ea2453df831a1bd07c302e06c4d79d8da4f5a5e89a0"
+    },
+    {
+      "source": "Computer Organization/final/src/06_综合计算专题.md",
+      "dest": "Theory/Computer_Organization_Final/06_综合计算专题.md",
+      "group": "计算机组成",
+      "title": "综合计算专题 | 性能、流水线、多发射与异常",
+      "date": "2026-11-10",
+      "sha256": "36ee5ec91960ad1030dc55fa02014e2fdbdd9844d9d839ccae43c0464cc6f061"
+    },
+    {
+      "source": "Computer Organization/final/src/08_计算与设计工作坊.md",
+      "dest": "Theory/Computer_Organization_Final/08_计算与设计工作坊.md",
+      "group": "计算机组成",
+      "title": "计算与设计工作坊 | 12 道完整解答",
+      "date": "2026-11-10",
+      "sha256": "11b433c43d1c3129ca619617d316224df744daa6d9a1c85c6404322aea7d96fa"
+    },
+    {
+      "source": "Computer Organization/final/src/09_模拟期末卷.md",
+      "dest": "Theory/Computer_Organization_Final/09_模拟期末卷.md",
+      "group": "计算机组成",
+      "title": "期末模拟卷 A/B 与完整答案",
+      "date": "2026-11-10",
+      "sha256": "7e7a75e5309d9109a84b4d76328424d112e510b3b69a985430a5402e63a90e9f"
+    },
+    {
+      "source": "Computer Organization/final/src/10_考场速查卡.md",
+      "dest": "Theory/Computer_Organization_Final/10_考场速查卡.md",
+      "group": "计算机组成",
+      "title": "考场速查卡 | Computer Organization Chapters 1-4（含 Part 2 流水线）",
+      "date": "2026-11-10",
+      "sha256": "19956ae0529ce2a8e7e6314e5346af9f962faa0cb588c52588a1480530178f66"
+    },
+    {
+      "source": "Computer Organization/final/src/11_术语索引增补.md",
+      "dest": "Theory/Computer_Organization_Final/11_术语索引增补.md",
+      "group": "计算机组成",
+      "title": "术语索引增补 | 流水线、异常、ILP 与真实处理器",
+      "date": "2026-11-10",
+      "sha256": "36b3b77b5d06816f27acefad7cbd3006fa2d30917b58caed5f2ac69bd5638f98"
+    },
+    {
+      "source": "Computer Organization/final/src/13_英文题库_流水线_Q81-Q110.md",
+      "dest": "Theory/Computer_Organization_Final/13_英文题库_流水线_Q81-Q110.md",
+      "group": "计算机组成",
+      "title": "English Problem Set | Chapter 4 Part 2（Q81-Q110）",
+      "date": "2026-11-10",
+      "sha256": "0ea9711d14e13132bef04fd2f4ac76203a158943954cfdd868ea95cb3b4aa697"
+    },
+    {
+      "source": "Computer Organization/final/src/18_零基础入门.md",
+      "dest": "Theory/Computer_Organization_Final/18_零基础入门.md",
+      "group": "计算机组成",
+      "title": "零基础入门 | 从“完全不会”到能看懂这套资料",
+      "date": "2026-11-10",
+      "sha256": "c968923d31be780a2e8e05c983ec866d081ee19d9c49c6876eaaf7e8c83a1731"
+    },
+    {
+      "source": "Computer Organization/final/src/20_控制信号总表_多类型扩展.md",
+      "dest": "Theory/Computer_Organization_Final/20_控制信号总表_多类型扩展.md",
+      "group": "计算机组成",
+      "title": "控制信号总表（多类型扩展） | Single-cycle control signals",
+      "date": "2026-11-11",
+      "sha256": "85297ab2b2e49e60ad96fcd2b255155ea1661c00d0b1906e1b954892fdaa28c0"
+    },
+    {
+      "source": "Computer Organization/final/src/21_实验速查_Lab3-Lab6.md",
+      "dest": "Theory/Computer_Organization_Final/21_实验速查_Lab3-Lab6.md",
+      "group": "计算机组成",
+      "title": "实验速查 | Lab3–Lab6 与 Verilog 实现",
+      "date": "2026-11-11",
+      "sha256": "8791441ff6ce15404ff60777905d9eba4464e071b97aa6b9e667e3bd69887701"
+    },
+    {
+      "source": "Computer Organization/final/src/22_易错点与阴题清单.md",
+      "dest": "Theory/Computer_Organization_Final/22_易错点与阴题清单.md",
+      "group": "计算机组成",
+      "title": "易错点与“阴题”清单 | 考前最后一册",
+      "date": "2026-11-11",
+      "sha256": "31d337ab2fc1d01086d9400e6ceeabf4c9ac9aba1cd85b57d71d554fb8953855"
+    },
+    {
+      "source": "Computer Organization/lab/lab2/docs/report/lab2_report.md",
+      "dest": "Lab/Computer_Organization/Lab2/report.md",
+      "group": "计算机组成实验",
+      "title": "Lab02 CPU 调试测试环境（IP2SOC）实验报告（草稿）",
+      "date": "2026-11-02",
+      "sha256": "2d11721c96f1794c95712cc200258e3cf834094b85244eab2cb3a7e14dd84c32"
+    },
+    {
+      "source": "Computer Organization/lab/lab3/docs/report/lab3_report.md",
+      "dest": "Lab/Computer_Organization/Lab3/report.md",
+      "group": "计算机组成实验",
+      "title": "Lab 3 实验报告：32 位乘法、除法与浮点加法",
+      "date": "2026-12-01",
+      "sha256": "283ebfa568ad8081301930ff173d7ceb358ceba3e4b88f2ad3c0e882653818b3"
+    },
+    {
+      "source": "Computer Organization/lab/lab4/docs/report/lab4_report.md",
+      "dest": "Lab/Computer_Organization/Lab4/report.md",
+      "group": "计算机组成实验",
+      "title": "Lab 4 实验报告：单周期 CPU 的设计与验证",
+      "date": "2026-12-01",
+      "sha256": "9d0f3788c5875c6260c3e1a24ee0aa84f5a0e257cb624269a1cf9d48bb2eed1e"
+    },
+    {
+      "source": "Advanced Data Structure & Algorithm Analysis/lesson/discuss/Discuss_8/discuss_8.md",
+      "dest": "Theory/ADS_Discussions/discuss-8.md",
+      "group": "高级数据结构",
+      "title": "讨论 8：动态规划",
+      "date": "2026-11-03",
+      "sha256": "815ef045c77a09efb562ea717c5c8634d0c7855ee62e2386d697f1185c59bff6"
+    },
+    {
+      "source": "Advanced Data Structure & Algorithm Analysis/lesson/discuss/Discuss_11/discuss_11.md",
+      "dest": "Theory/ADS_Discussions/discuss-11.md",
+      "group": "高级数据结构",
+      "title": "讨论 11：装箱与背包",
+      "date": "2026-11-24",
+      "sha256": "617037b160856cccbed112e9b0f1d1e9dea95750296ea0c442be8a9742afec34"
+    },
+    {
+      "source": "Advanced Data Structure & Algorithm Analysis/lesson/discuss/Discuss_12/discuss_12.md",
+      "dest": "Theory/ADS_Discussions/discuss-12.md",
+      "group": "高级数据结构",
+      "title": "讨论 12：匹配与 MaxCut",
+      "date": "2026-12-01",
+      "sha256": "f422db160d272d73a9bf3b2262a0ed195b390441407e254099550dab022bdcea"
+    },
+    {
+      "source": "Advanced Data Structure & Algorithm Analysis/project/Project_5/report/report.md",
+      "dest": "Lab/Advanced_Data_Structure/Project5_Coupons/report.md",
+      "group": "高级数据结构",
+      "title": "Project 5：Shopping With Coupons",
+      "date": "2026-11-14",
+      "sha256": "512700db7b041b480ea2cff1cd8afedcbb76901edd2ffe6b686cce55968f97c0"
+    },
+    {
+      "source": "General Physics(H)/II/output/公式总表与求导速查.md",
+      "dest": "Theory/Physics_II_Review/formulas.md",
+      "group": "普通物理 II",
+      "title": "普通物理学（H）II · 公式总表与求导速查",
+      "date": "2026-11-20",
+      "sha256": "c471d91920d86707669870ba0c11db2c764fc2a19a025c965d0eb14ed62c00f5"
+    },
+    {
+      "source": "General Physics(H)/II/output/中英术语词汇对照表.md",
+      "dest": "Theory/Physics_II_Review/glossary.md",
+      "group": "普通物理 II",
+      "title": "大学物理（H）II · 中英术语与词汇对照表",
+      "date": "2026-11-19",
+      "sha256": "905b8e01befcb6ba697a7ff462efcffd16076bca423a6431f2da75fb2703c646"
+    },
+    {
+      "source": "普通物理学实验/II/Week_6-PN结正向压降温度特性分析/formal/formal.tex",
+      "dest": "Lab/Physics_Lab/II/pn-junction.md",
+      "title": "PN 结正向压降与温度",
+      "group": "普通物理实验 II",
+      "date": "2026-11-03",
+      "sha256": "4f7a22b80589723acf29be443211f8e068011324469ad78794979ff7c9b758e9",
+      "mode": "excerpt"
+    },
+    {
+      "source": "普通物理学实验/II/Week_7-示波器与拍频测量/formal/formal.tex",
+      "dest": "Lab/Physics_Lab/II/oscilloscope-beats.md",
+      "title": "示波器与拍频测量",
+      "group": "普通物理实验 II",
+      "date": "2026-11-10",
+      "sha256": "744c3ae153c9f9403e30076c5d68e8a3a65ff63fe00b14155825e3f96804d203",
+      "mode": "excerpt"
+    }
+  ]
+}

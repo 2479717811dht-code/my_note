@@ -1,19 +1,22 @@
 ---
-title: 实验实战与课设 · Engineering Lab
+title: 实验与作业
 description: 浙江大学计算机科学与技术专业实验报告、Vivado 工程、课程大作业与物理实验全归档
 ---
 
-# 实验实战与课设 · Engineering Lab
+# 实验与作业
 
-<div class="garden-badge">🧪 软硬件协同实战 · 从代码逻辑到硅片硬件与科学实验</div>
+## 这学期补充
 
-这里系统归档了计科专业核心实验课、高阶算法课程大作业设计、硬件体系Vivado工程源码与普通物理学实验报告，供学术交流与课设参考。
+[计组 Lab 2–4、ADS 新作业与普物实验 II](/Guide/semester)
+
+
+实验报告和课程作业放在这里，部分附了代码和数据。
 
 ---
 
 ## ⚡ 核心硬件与体系实验 · Hardware & Systems
 
-从门级组合时序逻辑到片上 SoC 计算机系统的全流程硬件设计实战：
+数字逻辑和计算机组成的实验。
 
 <div class="garden-bento-grid">
   <a href="./Digital-Logic-Design-Lab.html" class="bento-card">
@@ -67,7 +70,7 @@ description: 浙江大学计算机科学与技术专业实验报告、Vivado 工
 
 ## 🌲 核心算法与高阶课设 · Algorithm Course Projects
 
-深入算法性能基准、复杂图网络优化与前沿启发式搜索的大作业设计报告：
+数据结构课的几份作业。
 
 <div class="garden-bento-grid">
   <a href="./Fundamentals_of_Data_Structure/Project1_Search/project1.html" class="bento-card">
@@ -220,7 +223,7 @@ description: 浙江大学计算机科学与技术专业实验报告、Vivado 工
     <div>
       <div class="bento-card-top">
         <span class="bento-code-badge">PHY LAB</span>
-        <span class="bento-tag-badge math">实验全景</span>
+        <span class="bento-tag-badge math">实验</span>
       </div>
       <div class="bento-card-body">
         <div class="bento-icon-box">🌌</div>

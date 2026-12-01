@@ -3,7 +3,10 @@
     "docs:dev": "vitepress dev",
     "docs:build": "node --max-old-space-size=8192 ./node_modules/vitepress/bin/vitepress.js build",
     "docs:preview": "vitepress preview",
-    "build": "node --max-old-space-size=8192 ./node_modules/vitepress/bin/vitepress.js build"
+    "build": "node --max-old-space-size=8192 ./node_modules/vitepress/bin/vitepress.js build",
+    "test": "node --test tests/course-catalog.test.mjs",
+    "test:build": "node --test --max-old-space-size=8192 tests/build.test.mjs",
+    "test:content": "node scripts/validate-content.mjs"
   },
   "devDependencies": {
     "@mdit/plugin-footnote": "^0.23.2",

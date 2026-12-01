@@ -5,9 +5,13 @@ description: 浙江大学普通物理学实验 I & II 完整实验报告合集�
 
 # 普通物理学实验集 · General Physics Lab
 
-<div class="garden-badge">🔬 实践出真知 · 物理量精密测量与误差分析</div>
+## 实验 II 补充
 
-普通物理学实验是浙江大学工科与计算机专业的基础科学实验课程。本模块系统收录了大学物理实验（一）与大学物理实验（二）共计 14 项完整实验报告、预习报告、数据处理及误差分析。
+- [第 6 周：PN 结](./Physics_Lab/II/pn-junction)
+- [第 7 周：示波器与拍频](./Physics_Lab/II/oscilloscope-beats)
+
+
+这里放普物实验 I、II 的报告和数据处理记录。新补的两篇实验摘录在上面。
 
 ---
 

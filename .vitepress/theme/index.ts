@@ -1,11 +1,12 @@
 import DefaultTheme from 'vitepress/theme'
-import { h } from 'vue'
+import { h, defineAsyncComponent } from 'vue'
 import MusicToggle from './MusicToggle.vue'
-import BreakGames from './BreakGames.vue'
+const BreakGames = defineAsyncComponent(() => import('./BreakGames.vue'))
 import CourseMatrix from './CourseMatrix.vue'
 import AsideOutlineTracker from './AsideOutlineTracker.vue'
 import CollegeLogoFilter from './CollegeLogoFilter.vue'
-import './custom.css'
+import './reading.css'
+import './home.css'
 
 export default {
   extends: DefaultTheme,

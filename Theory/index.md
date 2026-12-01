@@ -1,19 +1,22 @@
 ---
-title: 理论课程集 · Theory Notes
-description: 浙江大学计算机科学与技术专业核心理论课与数理基石深度笔记全集
+title: 课程笔记
+description: 浙江大学计算机科学与技术专业核心理论课与数学与物理课程笔记
 ---
 
-# 理论课程集 · Theory Notes
+# 课程笔记
 
-<div class="garden-badge">💡 格物致知 · 体系化推导与知识沉淀</div>
+## 2026 秋冬更新
 
-欢迎查阅专业理论课深度笔记。这里系统记录了从大一编程基石、大二软硬件核心，到高阶算法、数理物理基石与工程实战的完整推导过程与题型总结。
+[本学期新整理的笔记与练习](/Guide/semester)
+
+
+各门课的笔记放在这里，按科目找就行。
 
 ---
 
 ## 💻 计科核心专业课 · Computer Science Core
 
-计科专业核心骨架课程，建立底层系统认知与算法功底：
+编程、数据结构和计算机系统相关课程。
 
 <div class="garden-bento-grid">
   <a href="./Fundamentals_of_Data_Structure.html" class="bento-card">
@@ -32,7 +35,7 @@ description: 浙江大学计算机科学与技术专业核心理论课与数理�
     </div>
     <div class="bento-card-footer">
       <div class="bento-chips">
-        <span class="bento-chip">84K字精研</span>
+        <span class="bento-chip">课程笔记</span>
         <span class="bento-chip">Dijkstra/堆</span>
       </div>
       <span class="bento-arrow">→</span>
@@ -55,7 +58,7 @@ description: 浙江大学计算机科学与技术专业核心理论课与数理�
     </div>
     <div class="bento-card-footer">
       <div class="bento-chips">
-        <span class="bento-chip">260K字大扩充</span>
+        <span class="bento-chip">课程笔记</span>
         <span class="bento-chip">摊还分析</span>
       </div>
       <span class="bento-arrow">→</span>
@@ -94,7 +97,7 @@ description: 浙江大学计算机科学与技术专业核心理论课与数理�
       <div class="bento-card-body">
         <div class="bento-icon-box">🎯</div>
         <div class="bento-content">
-          <span class="bento-title">计组期中全景手册与速查卡</span>
+          <span class="bento-title">计组期中手册与速查卡</span>
           <span class="bento-desc">单周期数据通路推导、流水线冲突处理详解、ALU/浮点运算与考场速查卡</span>
         </div>
       </div>
@@ -157,7 +160,7 @@ description: 浙江大学计算机科学与技术专业核心理论课与数理�
 
 ---
 
-## 📐 数理基石与工程物理 · Mathematics & Physics
+## 📐 数学与物理与工程物理 · Mathematics & Physics
 
 数学与自然科学底层基石，构建严谨形式逻辑与物理直觉：
 
@@ -189,7 +192,7 @@ description: 浙江大学计算机科学与技术专业核心理论课与数理�
     <div>
       <div class="bento-card-top">
         <span class="bento-code-badge">DM</span>
-        <span class="bento-tag-badge math">数理基石</span>
+        <span class="bento-tag-badge math">数学与物理</span>
       </div>
       <div class="bento-card-body">
         <div class="bento-icon-box">📐</div>
@@ -286,7 +289,7 @@ description: 浙江大学计算机科学与技术专业核心理论课与数理�
       <div class="bento-card-body">
         <div class="bento-icon-box">⚙️</div>
         <div class="bento-content">
-          <span class="bento-title">力学导论 · 期末全景复习</span>
+          <span class="bento-title">力学导论 · 期末复习</span>
           <span class="bento-desc">动量与能量定理、刚体动力学、流体力学初步、模拟考题精选与考前速记导图</span>
         </div>
       </div>
@@ -303,7 +306,7 @@ description: 浙江大学计算机科学与技术专业核心理论课与数理�
 
 ---
 
-## 🛠️ 编程算法与工程实战 · Practice & Engineering
+## 🛠️ 编程算法与练习 · Practice & Engineering
 
 日常算法刷题积累与硬件描述语言核心规范：
 
@@ -394,14 +397,14 @@ description: 浙江大学计算机科学与技术专业核心理论课与数理�
       <div class="bento-card-body">
         <div class="bento-icon-box">📜</div>
         <div class="bento-content">
-          <span class="bento-title">形势与政策 I · 背诵版复习精研</span>
+          <span class="bento-title">形势与政策 I · 背诵版复习整理</span>
           <span class="bento-desc">国内外时事热点专题系统梳理、政策背景深度解析与期末关键题干背诵资料</span>
         </div>
       </div>
     </div>
     <div class="bento-card-footer">
       <div class="bento-chips">
-        <span class="bento-chip">66KB精研背诵</span>
+        <span class="bento-chip">复习笔记</span>
         <span class="bento-chip">期末专题</span>
       </div>
       <span class="bento-arrow">→</span>

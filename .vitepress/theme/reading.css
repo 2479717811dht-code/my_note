@@ -1,0 +1,88 @@
+/* Shared colors and document styles live here; the homepage has its own layout. */
+:root {
+  --vp-c-brand-1: #a44732; --vp-c-brand-2: #913b29; --vp-c-brand-3: #aa4c36;
+  --vp-c-brand-soft: #b65b4414;
+  --vp-c-bg: #faf8f4; --vp-c-bg-alt: #f2eee7; --vp-c-bg-soft: #f1ede6; --vp-c-bg-elv: #fffefa;
+  --vp-c-text-1: #302d29; --vp-c-text-2: #66615a; --vp-c-text-3: #777168;
+  --vp-c-divider: #e4dfd5; --vp-c-border: #d6d0c5;
+  --vp-sidebar-bg-color: var(--vp-c-bg); --vp-nav-bg-color: var(--vp-c-bg);
+  --vp-font-family-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --vp-font-family-mono: 'Cascadia Code', 'SFMono-Regular', Consolas, monospace;
+  --wi-text: var(--vp-c-text-1); --wi-text-soft: var(--vp-c-text-2); --wi-muted: var(--vp-c-text-2);
+  --wi-heading: var(--vp-c-text-1); --wi-accent: var(--vp-c-brand-1); --wi-accent-dark: var(--vp-c-brand-2);
+  --wi-border: var(--vp-c-border); --wi-border-light: var(--vp-c-divider);
+  --wi-quote-text: var(--vp-c-text-2); --wi-epigraph-border: var(--vp-c-border);
+}
+.dark {
+  --vp-c-brand-1: #e6a18b; --vp-c-brand-2: #efb6a3; --vp-c-brand-3: #b9654d; --vp-c-brand-soft: #e6a18b18;
+  --vp-c-bg: #1c1c1b; --vp-c-bg-alt: #232321; --vp-c-bg-soft: #282825; --vp-c-bg-elv: #262624;
+  --vp-c-text-1: #eeeae2; --vp-c-text-2: #bab5ac; --vp-c-text-3: #aaa49a;
+  --vp-c-divider: #3a3935; --vp-c-border: #4d4b45;
+}
+::selection { background: var(--vp-c-brand-soft); }
+:focus-visible { outline: 2px solid var(--vp-c-brand-1); outline-offset: 4px; }
+.vp-doc { font-size: 16px; line-height: 1.85; overflow-wrap: break-word; }
+.vp-doc p, .vp-doc li { line-height: 1.9; }
+.vp-doc h1 { letter-spacing: -.035em; line-height: 1.4; }
+.vp-doc h2 { margin-top: 40px; letter-spacing: -.02em; }
+.vp-doc h3 { line-height: 1.6; }
+.vp-doc table { display: block; max-width: 100%; overflow-x: auto; font-size: 14px; }
+.vp-doc th { white-space: nowrap; }
+.vp-doc td { min-width: 100px; }
+.vp-doc img { max-width: 100%; height: auto; border-radius: 6px; }
+.vp-doc mjx-container[display='true'], .vp-doc .math { max-width: 100%; overflow-x: auto; overflow-y: hidden; padding-block: 6px; }
+.vp-doc pre { tab-size: 4; }
+.vp-doc details:not(.custom-block) { margin: 16px 0; padding: 14px 18px; border: 1px solid var(--vp-c-divider); border-radius: 8px; }
+.vp-doc summary { cursor: pointer; font-weight: 600; }
+.vp-doc .note-center { display: block; text-align: center; }
+.vp-doc .note-center img { margin: auto; }
+.VPDoc .content-container { max-width: 800px !important; }
+.VPSidebarItem .text { line-height: 1.65; }
+nav.table-of-contents { border-left: 2px solid var(--vp-c-divider); padding-left: 20px; margin: 24px 0; }
+nav.table-of-contents li { font-size: 14px; }
+.VPNavBarTitle .logo { border-radius: 50%; }
+.music-toggle:focus-visible { outline: 2px solid var(--vp-c-brand-1); outline-offset: 4px; }
+
+/* Older landing pages use these small shared components. */
+.garden-bento-grid, .garden-bookmarks-grid, .journal-bento-grid, .roadmap-step-grid, .features-bento-grid, .ai-assistant-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; margin: 24px 0;
+}
+.bento-card, .bookmark-card, .journal-bento-card, .roadmap-step-card, .feature-bento-card, .ai-assistant-card {
+  display: flex; flex-direction: column; gap: 12px; padding: 22px; border: 1px solid var(--vp-c-divider);
+  border-radius: 10px; background: var(--vp-c-bg-elv); color: var(--vp-c-text-1) !important; text-decoration: none !important;
+}
+.bento-card:hover, .bookmark-card:hover, .journal-bento-card:hover { border-color: var(--vp-c-brand-1); }
+.bento-card-top, .bento-card-footer, .bookmark-header, .journal-footer { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.bento-card-body, .bookmark-title-group, .feature-bento-card { display: flex; gap: 14px; }
+.bento-card-footer { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--vp-c-divider); font-size: 12px; }
+.bento-content, .feature-content { min-width: 0; }
+.bento-title, .bookmark-name, .feature-title, .step-title, .ai-card-name { display: block; font-weight: 650; margin-bottom: 6px; }
+.bento-desc, .bookmark-desc, .feature-desc, .step-desc, .ai-card-desc { display: block; color: var(--vp-c-text-2); font-size: 14px; line-height: 1.75; }
+.bento-code-badge, .bento-tag-badge, .bento-chip, .bookmark-tag, .step-tag-pill, .journal-meta-badge, .journal-badge, .step-phase-badge {
+  display: inline-block; font-size: 12px; color: var(--vp-c-text-2); background: var(--vp-c-bg-soft); padding: 2px 8px; border-radius: 4px;
+}
+.bento-chips, .step-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.bento-icon-box, .bookmark-icon, .feature-icon-box, .ai-card-icon { font-size: 24px; flex-shrink: 0; }
+.garden-badge { display: inline-block; color: var(--vp-c-brand-1); font-size: 13px; margin: 8px 0 18px; }
+.garden-quote-box, .journal-header-box, .journal-postscript-card, .lebron-motto { border-left: 2px solid var(--vp-c-brand-1); padding: 16px 24px; margin: 28px 0; background: var(--vp-c-bg-soft); }
+.garden-quote-title, .journal-postscript-title, .motto-tagline { font-weight: 650; margin-bottom: 8px; }
+.garden-quote-content, .motto-quote-cn, .motto-author, .garden-photo-caption { color: var(--vp-c-text-2); font-size: 14px; }
+.garden-photo-frame, .garden-banner-card { max-width: 680px; margin: 24px auto; }
+.garden-meme-gallery { display: flex; flex-wrap: wrap; gap: 20px; }
+.garden-meme-item { max-width: 220px; }
+.garden-photo-caption { text-align: center; margin-top: 8px; }
+
+@media (max-width: 640px) {
+  .vp-doc { font-size: 16px; }
+  .vp-doc h1 { font-size: 28px; }
+  .vp-doc td, .vp-doc th { padding: 8px 10px; }
+  .vp-doc div[class*='language-'] { border-radius: 6px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+@media print {
+  .VPNav, .VPSidebar, .VPDocAside, .VPLocalNav, .VPDocFooter { display: none !important; }
+  .VPContent, .VPDoc { padding: 0 !important; }
+  .vp-doc { color: #111; }
+}

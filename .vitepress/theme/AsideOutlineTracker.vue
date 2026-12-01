@@ -40,7 +40,7 @@ onUnmounted(() => {
 <template>
   <div class="aside-companion-card">
     <!-- 昼夜模式切换按钮 -->
-    <div class="theme-mode-row" @click="toggleDark" :title="isDark ? '切换至日间浅色模式' : '切换至深色夜间模式'">
+    <button type="button" class="theme-mode-row" @click="toggleDark" :aria-pressed="isDark" :title="isDark ? '切换为浅色模式' : '切换为深色模式'">
       <div class="theme-mode-info">
         <span class="theme-icon">{{ isDark ? '🌙' : '☀️' }}</span>
         <span class="theme-text">{{ isDark ? '暗夜模式' : '日间模式' }}</span>
@@ -48,7 +48,7 @@ onUnmounted(() => {
       <div class="theme-switch-pill" :class="{ 'is-dark': isDark }">
         <span class="switch-knob"></span>
       </div>
-    </div>
+    </button>
 
     <!-- 阅读进度条 -->
     <div class="reading-progress-wrap">

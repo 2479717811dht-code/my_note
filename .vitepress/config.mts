@@ -32,11 +32,12 @@ const typoraTocCompat = {
 export default withMermaid(
   defineConfig({
     base: '/my_note/',
+    srcExclude: ['docs/**', 'README.md'],
 
     lang: 'zh-CN',
 
     title: 'My Note',
-    description: '我的数字花园',
+    description: 'ZJU 课程笔记、实验记录和一些杂七杂八。',
 
     // 开启深色 / 浅色模式切换
     appearance: true,
@@ -99,10 +100,11 @@ export default withMermaid(
       // 右侧目录：显示 h2 到 h6
       outline: {
         level: 'deep',
-        label: '本页大纲 · 导航追踪'
+        label: '本页目录'
       },
 
       nav: [
+        { text: '这学期', link: '/Guide/semester' },
         {
           text: '首页',
           link: '/'
@@ -110,7 +112,7 @@ export default withMermaid(
         {
           text: '理论课程',
           items: [
-            { text: '理论课全景导读', link: '/Theory/' },
+            { text: '理论课目录', link: '/Theory/' },
             { text: '计科核心专业课', link: '/Theory/Fundamentals_of_Data_Structure' },
             { text: '数理基石与物理', link: '/Theory/Probability_and_Mathematical_Statistics' },
             { text: '编程与算法实战', link: '/Theory/Algorithms_Practice' },
@@ -120,7 +122,7 @@ export default withMermaid(
         {
           text: '实验与大作业',
           items: [
-            { text: '实验总览导读', link: '/Lab/' },
+            { text: '实验目录', link: '/Lab/' },
             { text: '数字逻辑设计实验 (DLD)', link: '/Lab/Digital-Logic-Design-Lab' },
             { text: '计算机组成体系实验 (CO)', link: '/Lab/Computer-Organization-Lab' },
             { text: '普通物理学实验集 (PHY)', link: '/Lab/Physics-Lab' }
@@ -145,6 +147,13 @@ export default withMermaid(
       ],
 
       sidebar: [
+        { text: '2026 秋冬', collapsed: false, items: [
+          { text: '本学期更新', link: '/Guide/semester' },
+          { text: '计组期末复习', link: '/Theory/Computer_Organization_Final/' },
+          { text: '概率统计题库', link: '/Theory/Probability_Practice/' },
+          { text: 'ADS 讨论与作业', link: '/Theory/ADS_Discussions/' },
+          { text: '普物 II 复习与实验', link: '/Theory/Physics_II_Review/' }
+        ] },
         {
           text: '开始阅读',
           collapsed: false,
@@ -160,7 +169,7 @@ export default withMermaid(
           collapsed: false,
           items: [
             {
-              text: 'Read Me · 理论课总览',
+              text: 'Read Me · 理论课目录',
               link: '/Theory/'
             },
             {
@@ -184,7 +193,7 @@ export default withMermaid(
                   link: '/Theory/Computer_Organization'
                 },
                 {
-                  text: 'CO · 期中备考全景手册与速查卡 🚀',
+                  text: 'CO · 期中复习与速查卡',
                   link: '/Theory/Computer_Organization_Midterm'
                 },
                 {
@@ -246,7 +255,7 @@ export default withMermaid(
                   link: '/Theory/Marxism'
                 },
                 {
-                  text: '形势与政策 I · 背诵版复习精研',
+                  text: '形势与政策 I · 复习笔记',
                   link: '/Theory/Situation_and_Policy'
                 }
               ]
@@ -484,7 +493,7 @@ export default withMermaid(
       skipToContentLabel: '跳到正文',
 
       footer: {
-        message: 'Built with VitePress · My Digital Garden',
+        message: '边学边记，慢慢补。 · VitePress',
         copyright: 'Copyright © 2026 H.T.Deng'
       }
     }
